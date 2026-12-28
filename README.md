@@ -2,7 +2,7 @@
 
 Calculadora de costos de transferencia, patentamiento 0 km y prenda en Córdoba, para Tutu Automotores.
 
-Es una sola página (`index.html`), sin servidor, instalación ni claves. El logo va incluido en el archivo; la tipografía Montserrat se carga de Google Fonts.
+**La calculadora ahora está en los accesos de TUTU, con mail y clave:** https://tutu-appshet-production.up.railway.app/accesos/transferencias/ (repo `tutu-appshet`, `privado/herramientas/transferencias/index.html`). Esta página solo lleva a esa dirección.
 
 ## Qué calcula
 
@@ -17,7 +17,7 @@ Total = arancel DNRPA + sellos de Rentas + honorarios de gestoría + prenda + de
 ## Cambiar los aranceles
 
 - **En la página:** sección "Aranceles y alícuotas". El cambio queda guardado solo en ese navegador.
-- **Para todos:** editar la línea `const P0={...}` de `index.html` y subir el cambio. Quien haya modificado aranceles en su navegador tiene que tocar "Volver a los valores originales". Al cambiarlos, actualizar también la fecha "Al 18/12/2026".
+- **Para todos:** editar la línea `const P0={...}` de ese archivo y subir el cambio. Quien haya modificado aranceles en su navegador tiene que tocar "Volver a los valores originales". Al cambiarlos, actualizar también la fecha "Al 18/12/2026".
 
 ## Valores a confirmar
 
@@ -28,4 +28,4 @@ Total = arancel DNRPA + sellos de Rentas + honorarios de gestoría + prenda + de
 
 ## Probar las cuentas
 
-Con Node instalado: `node test.js`. Compara la fórmula con los casos de referencia.
+En `tutu-appshet`, con Node instalado: `node pruebas/transferencias.test.js`. Compara la fórmula con los casos de referencia.
